@@ -10,20 +10,20 @@
     "astro": "astro"
   },
   "dependencies": {
-    "@astrojs/react": "^7.0.0",
-    "@astrojs/starlight": "^0.42.5",
+    "@astrojs/react": "^7.1.11",
+    "@astrojs/starlight": "^0.43.4",
     "@astrojs/starlight-tailwind": "^5.0.0",
-    "@tailwindcss/vite": "^4.3.3",
-    "@types/react": "^19.3.0",
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
-    "astro": "^7.4.13",
-    "motion": "^14.0.0",
-    "react": "^19.3.0",
-    "react-dom": "^19.3.0",
-    "tailwindcss": "^4.3.3",
-    "typescript": "^7.0.2"
+    "astro": "^7.5.3",
+    "motion": "^15.0.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^7.1.2"
   },
   "devDependencies": {
-    "prettier": "^3.9.9"
+    "prettier": "^3.10.3"
   }
 }
